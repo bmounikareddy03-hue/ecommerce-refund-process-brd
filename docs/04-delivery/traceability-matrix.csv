@@ -1,0 +1,8 @@
+Goal ID,Business Objective,BR ID,Requirement Name,User Story ID,Test Case ID,QA Status
+OBJ-01,Automate 80% of standard return approvals,BR-01,30-Day Return Window Check,US-01,TC-001,Passed
+OBJ-01,Automate 80% of standard return approvals,BR-02,Non-Returnable SKU Exclusion,US-01,TC-002,Passed
+OBJ-02,Eliminate unlabeled warehouse quarantine delays,BR-03,Instant RMA & QR Label Generation,US-02,TC-003,Passed
+OBJ-03,Cut refund turnaround from 6.5 days to <24 hours,BR-04,Tax & Fee Refund Calculation,US-03,TC-004,Passed
+OBJ-03,Cut refund turnaround from 6.5 days to <24 hours,BR-05,Automated Payment Gateway API Trigger,US-03,TC-005,Passed
+OBJ-04,Reduce WISMR support tickets by 65%,BR-06,Real-Time Status Tracker & Alerts,US-02,TC-006,Passed
+OBJ-03,Cut refund turnaround from 6.5 days to <24 hours,BR-07,QA Failed Exception Queue Routing,US-03,TC-007,Passed
